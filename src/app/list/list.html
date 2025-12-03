@@ -1,0 +1,9 @@
+<h2>Friends: {{ count }}</h2>
+
+<h3>{{ name }}</h3>
+
+@for (f of friends; track $index) {
+    <ul>
+        <li>{{ f.name }}</li>
+    </ul>
+}
